@@ -1,8 +1,0 @@
-{
-  "default": {
-    "backend": "Vulkan",
-    "resolutionScale": 4,
-    "jit": true,
-    "frameskip": 0
-  }
-}
